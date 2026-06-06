@@ -1,0 +1,527 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C5827C10-32D2-D72F-4639-49B48E591E74}|Business\\Business.csproj|c:\\users\\acafe\\source\\repos\\restaurantmanagementsystem\\business\\dtos\\menuitemdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5827C10-32D2-D72F-4639-49B48E591E74}|Business\\Business.csproj|solutionrelative:business\\dtos\\menuitemdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\TestReservationFlow.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TestReservationFlow.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\FIXES_SUMMARY.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FIXES_SUMMARY.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\DETAILED_FIXES.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DETAILED_FIXES.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\QUICK_REFERENCE.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QUICK_REFERENCE.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\SOLUTION_COMPLETE.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SOLUTION_COMPLETE.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\VISUAL_SUMMARY.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:VISUAL_SUMMARY.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\INDEX.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:INDEX.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\README_FIXES.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:README_FIXES.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\VERIFICATION_REPORT.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:VERIFICATION_REPORT.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\FINAL_SUMMARY.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FINAL_SUMMARY.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\DOCUMENTATION_INDEX.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DOCUMENTATION_INDEX.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\COMPLETION_CERTIFICATE.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:COMPLETION_CERTIFICATE.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\START_HERE.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:START_HERE.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\MASTER_SUMMARY.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MASTER_SUMMARY.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54B15E00-5038-90E9-2F7A-EFF10A915A83}|Entity\\Entity.csproj|c:\\users\\acafe\\source\\repos\\restaurantmanagementsystem\\entity\\models\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54B15E00-5038-90E9-2F7A-EFF10A915A83}|Entity\\Entity.csproj|solutionrelative:entity\\models\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5827C10-32D2-D72F-4639-49B48E591E74}|Business\\Business.csproj|c:\\users\\acafe\\source\\repos\\restaurantmanagementsystem\\business\\dtos\\orderdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5827C10-32D2-D72F-4639-49B48E591E74}|Business\\Business.csproj|solutionrelative:business\\dtos\\orderdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5827C10-32D2-D72F-4639-49B48E591E74}|Business\\Business.csproj|c:\\users\\acafe\\source\\repos\\restaurantmanagementsystem\\business\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5827C10-32D2-D72F-4639-49B48E591E74}|Business\\Business.csproj|solutionrelative:business\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|c:\\users\\acafe\\source\\repos\\restaurantmanagementsystem\\dal\\restaurantdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|solutionrelative:dal\\restaurantdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54B15E00-5038-90E9-2F7A-EFF10A915A83}|Entity\\Entity.csproj|c:\\users\\acafe\\source\\repos\\restaurantmanagementsystem\\entity\\models\\table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54B15E00-5038-90E9-2F7A-EFF10A915A83}|Entity\\Entity.csproj|solutionrelative:entity\\models\\table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5827C10-32D2-D72F-4639-49B48E591E74}|Business\\Business.csproj|c:\\users\\acafe\\source\\repos\\restaurantmanagementsystem\\business\\services\\reservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5827C10-32D2-D72F-4639-49B48E591E74}|Business\\Business.csproj|solutionrelative:business\\services\\reservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|c:\\users\\acafe\\source\\repos\\restaurantmanagementsystem\\dal\\data\\restaurantdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|solutionrelative:dal\\data\\restaurantdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|c:\\users\\acafe\\source\\repos\\restaurantmanagementsystem\\dal\\repositories\\reservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|solutionrelative:dal\\repositories\\reservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|c:\\users\\acafe\\source\\repos\\restaurantmanagementsystem\\dal\\repositories\\ireservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|solutionrelative:dal\\repositories\\ireservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5827C10-32D2-D72F-4639-49B48E591E74}|Business\\Business.csproj|c:\\users\\acafe\\source\\repos\\restaurantmanagementsystem\\business\\validators\\reservationvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5827C10-32D2-D72F-4639-49B48E591E74}|Business\\Business.csproj|solutionrelative:business\\validators\\reservationvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|c:\\users\\acafe\\source\\repos\\restaurantmanagementsystem\\dal\\migrations\\20260606065941_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|solutionrelative:dal\\migrations\\20260606065941_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82B4FB86-B83A-5FDE-CDE0-9E5390EA9060}|RestaurantWebApi\\RestaurantWebApi.csproj|c:\\users\\acafe\\source\\repos\\restaurantmanagementsystem\\restaurantwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82B4FB86-B83A-5FDE-CDE0-9E5390EA9060}|RestaurantWebApi\\RestaurantWebApi.csproj|solutionrelative:restaurantwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5827C10-32D2-D72F-4639-49B48E591E74}|Business\\Business.csproj|c:\\users\\acafe\\source\\repos\\restaurantmanagementsystem\\business\\business.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C5827C10-32D2-D72F-4639-49B48E591E74}|Business\\Business.csproj|solutionrelative:business\\business.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82B4FB86-B83A-5FDE-CDE0-9E5390EA9060}|RestaurantWebApi\\RestaurantWebApi.csproj|c:\\users\\acafe\\source\\repos\\restaurantmanagementsystem\\restaurantwebapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{82B4FB86-B83A-5FDE-CDE0-9E5390EA9060}|RestaurantWebApi\\RestaurantWebApi.csproj|solutionrelative:restaurantwebapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82B4FB86-B83A-5FDE-CDE0-9E5390EA9060}|RestaurantWebApi\\RestaurantWebApi.csproj|c:\\users\\acafe\\source\\repos\\restaurantmanagementsystem\\restaurantwebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{82B4FB86-B83A-5FDE-CDE0-9E5390EA9060}|RestaurantWebApi\\RestaurantWebApi.csproj|solutionrelative:restaurantwebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MenuItemDtos.cs",
+              "DocumentMoniker": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\Business\\DTOs\\MenuItemDtos.cs",
+              "RelativeDocumentMoniker": "Business\\DTOs\\MenuItemDtos.cs",
+              "ToolTip": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\Business\\DTOs\\MenuItemDtos.cs",
+              "RelativeToolTip": "Business\\DTOs\\MenuItemDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T07:41:13.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Reservation.cs",
+              "DocumentMoniker": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\Entity\\Models\\Reservation.cs",
+              "RelativeDocumentMoniker": "Entity\\Models\\Reservation.cs",
+              "ToolTip": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\Entity\\Models\\Reservation.cs",
+              "RelativeToolTip": "Entity\\Models\\Reservation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T07:35:55.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OrderDtos.cs",
+              "DocumentMoniker": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\Business\\DTOs\\OrderDtos.cs",
+              "RelativeDocumentMoniker": "Business\\DTOs\\OrderDtos.cs",
+              "ToolTip": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\Business\\DTOs\\OrderDtos.cs",
+              "RelativeToolTip": "Business\\DTOs\\OrderDtos.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T07:34:57.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\Business\\Mappings\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "Business\\Mappings\\MappingProfile.cs",
+              "ToolTip": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\Business\\Mappings\\MappingProfile.cs",
+              "RelativeToolTip": "Business\\Mappings\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T07:34:05.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RestaurantDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\DAL\\RestaurantDbContextFactory.cs",
+              "RelativeDocumentMoniker": "DAL\\RestaurantDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\DAL\\RestaurantDbContextFactory.cs",
+              "RelativeToolTip": "DAL\\RestaurantDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T07:32:29.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Table.cs",
+              "DocumentMoniker": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\Entity\\Models\\Table.cs",
+              "RelativeDocumentMoniker": "Entity\\Models\\Table.cs",
+              "ToolTip": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\Entity\\Models\\Table.cs",
+              "RelativeToolTip": "Entity\\Models\\Table.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T07:30:49.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ReservationService.cs",
+              "DocumentMoniker": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\Business\\Services\\ReservationService.cs",
+              "RelativeDocumentMoniker": "Business\\Services\\ReservationService.cs",
+              "ToolTip": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\Business\\Services\\ReservationService.cs",
+              "RelativeToolTip": "Business\\Services\\ReservationService.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAEwDIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T07:17:01.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MASTER_SUMMARY.md",
+              "DocumentMoniker": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\MASTER_SUMMARY.md",
+              "RelativeDocumentMoniker": "MASTER_SUMMARY.md",
+              "ToolTip": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\MASTER_SUMMARY.md",
+              "RelativeToolTip": "MASTER_SUMMARY.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIgBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-06-06T07:28:04.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "INDEX.md",
+              "DocumentMoniker": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\INDEX.md",
+              "RelativeDocumentMoniker": "INDEX.md",
+              "ToolTip": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\INDEX.md",
+              "RelativeToolTip": "INDEX.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-06-06T07:24:32.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "START_HERE.md",
+              "DocumentMoniker": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\START_HERE.md",
+              "RelativeDocumentMoniker": "START_HERE.md",
+              "ToolTip": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\START_HERE.md",
+              "RelativeToolTip": "START_HERE.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-06-06T07:26:55.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "RestaurantDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\DAL\\Data\\RestaurantDbContext.cs",
+              "RelativeDocumentMoniker": "DAL\\Data\\RestaurantDbContext.cs",
+              "ToolTip": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\DAL\\Data\\RestaurantDbContext.cs",
+              "RelativeToolTip": "DAL\\Data\\RestaurantDbContext.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwDAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T06:42:42.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SOLUTION_COMPLETE.md",
+              "DocumentMoniker": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\SOLUTION_COMPLETE.md",
+              "RelativeDocumentMoniker": "SOLUTION_COMPLETE.md",
+              "ToolTip": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\SOLUTION_COMPLETE.md",
+              "RelativeToolTip": "SOLUTION_COMPLETE.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHgBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-06-06T07:23:44.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "COMPLETION_CERTIFICATE.md",
+              "DocumentMoniker": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\COMPLETION_CERTIFICATE.md",
+              "RelativeDocumentMoniker": "COMPLETION_CERTIFICATE.md",
+              "ToolTip": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\COMPLETION_CERTIFICATE.md",
+              "RelativeToolTip": "COMPLETION_CERTIFICATE.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE4BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-06-06T07:26:34.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DOCUMENTATION_INDEX.md",
+              "DocumentMoniker": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\DOCUMENTATION_INDEX.md",
+              "RelativeDocumentMoniker": "DOCUMENTATION_INDEX.md",
+              "ToolTip": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\DOCUMENTATION_INDEX.md",
+              "RelativeToolTip": "DOCUMENTATION_INDEX.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-06-06T07:26:08.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FINAL_SUMMARY.md",
+              "DocumentMoniker": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\FINAL_SUMMARY.md",
+              "RelativeDocumentMoniker": "FINAL_SUMMARY.md",
+              "ToolTip": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\FINAL_SUMMARY.md",
+              "RelativeToolTip": "FINAL_SUMMARY.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFgBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-06-06T07:25:50.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "VERIFICATION_REPORT.md",
+              "DocumentMoniker": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\VERIFICATION_REPORT.md",
+              "RelativeDocumentMoniker": "VERIFICATION_REPORT.md",
+              "ToolTip": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\VERIFICATION_REPORT.md",
+              "RelativeToolTip": "VERIFICATION_REPORT.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-06-06T07:25:23.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "README_FIXES.md",
+              "DocumentMoniker": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\README_FIXES.md",
+              "RelativeDocumentMoniker": "README_FIXES.md",
+              "ToolTip": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\README_FIXES.md",
+              "RelativeToolTip": "README_FIXES.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-06-06T07:24:57.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "VISUAL_SUMMARY.md",
+              "DocumentMoniker": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\VISUAL_SUMMARY.md",
+              "RelativeDocumentMoniker": "VISUAL_SUMMARY.md",
+              "ToolTip": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\VISUAL_SUMMARY.md",
+              "RelativeToolTip": "VISUAL_SUMMARY.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAO4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-06-06T07:24:07.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ReservationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\DAL\\Repositories\\ReservationRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\Repositories\\ReservationRepository.cs",
+              "ToolTip": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\DAL\\Repositories\\ReservationRepository.cs",
+              "RelativeToolTip": "DAL\\Repositories\\ReservationRepository.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T07:21:08.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "QUICK_REFERENCE.md",
+              "DocumentMoniker": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\QUICK_REFERENCE.md",
+              "RelativeDocumentMoniker": "QUICK_REFERENCE.md",
+              "ToolTip": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\QUICK_REFERENCE.md",
+              "RelativeToolTip": "QUICK_REFERENCE.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-06-06T07:23:04.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DETAILED_FIXES.md",
+              "DocumentMoniker": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\DETAILED_FIXES.md",
+              "RelativeDocumentMoniker": "DETAILED_FIXES.md",
+              "ToolTip": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\DETAILED_FIXES.md",
+              "RelativeToolTip": "DETAILED_FIXES.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-06-06T07:22:47.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FIXES_SUMMARY.md",
+              "DocumentMoniker": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\FIXES_SUMMARY.md",
+              "RelativeDocumentMoniker": "FIXES_SUMMARY.md",
+              "ToolTip": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\FIXES_SUMMARY.md",
+              "RelativeToolTip": "FIXES_SUMMARY.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-06-06T07:21:58.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TestReservationFlow.ps1",
+              "DocumentMoniker": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\TestReservationFlow.ps1",
+              "RelativeDocumentMoniker": "TestReservationFlow.ps1",
+              "ToolTip": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\TestReservationFlow.ps1",
+              "RelativeToolTip": "TestReservationFlow.ps1",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-06-06T07:21:45.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IReservationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\DAL\\Repositories\\IReservationRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\Repositories\\IReservationRepository.cs",
+              "ToolTip": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\DAL\\Repositories\\IReservationRepository.cs",
+              "RelativeToolTip": "DAL\\Repositories\\IReservationRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAEBTwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T07:21:08.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ReservationValidator.cs",
+              "DocumentMoniker": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\Business\\Validators\\ReservationValidator.cs",
+              "RelativeDocumentMoniker": "Business\\Validators\\ReservationValidator.cs",
+              "ToolTip": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\Business\\Validators\\ReservationValidator.cs",
+              "RelativeToolTip": "Business\\Validators\\ReservationValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T07:16:50.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20260606065941_init.cs",
+              "DocumentMoniker": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\DAL\\Migrations\\20260606065941_init.cs",
+              "RelativeDocumentMoniker": "DAL\\Migrations\\20260606065941_init.cs",
+              "ToolTip": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\DAL\\Migrations\\20260606065941_init.cs",
+              "RelativeToolTip": "DAL\\Migrations\\20260606065941_init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T06:59:42.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\RestaurantWebApi\\Program.cs",
+              "RelativeDocumentMoniker": "RestaurantWebApi\\Program.cs",
+              "ToolTip": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\RestaurantWebApi\\Program.cs",
+              "RelativeToolTip": "RestaurantWebApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T06:48:58.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Business.csproj",
+              "DocumentMoniker": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\Business\\Business.csproj",
+              "RelativeDocumentMoniker": "Business\\Business.csproj",
+              "ToolTip": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\Business\\Business.csproj",
+              "RelativeToolTip": "Business\\Business.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-06T06:40:18.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\RestaurantWebApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "RestaurantWebApi\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\RestaurantWebApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "RestaurantWebApi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-06T06:40:03.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\RestaurantWebApi\\appsettings.json",
+              "RelativeDocumentMoniker": "RestaurantWebApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\acafe\\source\\repos\\RestaurantManagementSystem\\RestaurantWebApi\\appsettings.json",
+              "RelativeToolTip": "RestaurantWebApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-06T06:39:51.874Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1124,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

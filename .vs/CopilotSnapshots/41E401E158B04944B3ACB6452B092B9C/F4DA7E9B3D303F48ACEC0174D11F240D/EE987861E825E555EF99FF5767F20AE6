@@ -1,0 +1,90 @@
+﻿using AutoMapper;
+using Business.DTOs;
+using Core.Interfaces;
+using DAL.Repositories;
+using Entity.Models;
+using FluentValidation;
+
+namespace Business.Services;
+
+public class ReservationService : IReservationService
+{
+    private readonly IReservationRepository _reservationRepository;
+    private readonly ITableRepository _tableRepository;
+    private readonly IMapper _mapper;
+    private readonly IValidator<CreateReservationDto> _validator;
+
+    public ReservationService(IReservationRepository reservationRepository, ITableRepository tableRepository,
+        IMapper mapper, IValidator<CreateReservationDto> validator)
+    {
+        _reservationRepository = reservationRepository;
+        _tableRepository = tableRepository;
+        _mapper = mapper;
+        _validator = validator;
+    }
+
+    public async Task<dynamic> GetReservationByIdAsync(int id)
+    {
+        var reservation = await _reservationRepository.GetReservationWithDetailsAsync(id);
+        if (reservation == null)
+            throw new KeyNotFoundException($"Rezervasyon ID {id} bulunamadı.");
+        return _mapper.Map<ReservationDto>(reservation);
+    }
+
+    public async Task<IEnumerable<dynamic>> GetAllReservationsAsync()
+    {
+        var reservations = await _reservationRepository.GetAllAsync();
+        return _mapper.Map<List<ReservationDto>>(reservations);
+    }
+
+    public async Task<dynamic> CreateReservationAsync(dynamic createDto)
+    {
+        var dto = (CreateReservationDto)createDto;
+        await _validator.ValidateAndThrowAsync(dto);
+
+        // Check if table is already reserved for this date/time
+        var existingReservations = await _reservationRepository.GetTableReservationsAsync(dto.TableId, dto.ReservationDate);
+        if (existingReservations.Any())
+            throw new InvalidOperationException($"Masa {dto.TableId} bu tarih ve saatte zaten rezerve edilmiş.");
+
+        var reservation = _mapper.Map<Reservation>(dto);
+        await _reservationRepository.AddAsync(reservation);
+        await _reservationRepository.SaveChangesAsync();
+
+        // Update table reservation status
+        var table = await _tableRepository.GetByIdAsync(dto.TableId);
+        if (table != null)
+        {
+            table.IsReserved = true;
+            await _tableRepository.UpdateAsync(table);
+            await _tableRepository.SaveChangesAsync();
+        }
+
+        return _mapper.Map<ReservationDto>(reservation);
+    }
+
+    public async Task CancelReservationAsync(int id)
+    {
+        var reservation = await _reservationRepository.GetByIdAsync(id);
+        if (reservation == null)
+            throw new KeyNotFoundException($"Rezervasyon ID {id} bulunamadı.");
+
+        await _reservationRepository.DeleteAsync(reservation);
+        await _reservationRepository.SaveChangesAsync();
+
+        // Check if there are other reservations for this table
+        var tableReservations = await _reservationRepository.GetAllAsync();
+        var tableHasReservations = tableReservations.Any(r => r.TableId == reservation.TableId);
+
+        if (!tableHasReservations)
+        {
+            var table = await _tableRepository.GetByIdAsync(reservation.TableId);
+            if (table != null)
+            {
+                table.IsReserved = false;
+                await _tableRepository.UpdateAsync(table);
+                await _tableRepository.SaveChangesAsync();
+            }
+        }
+    }
+}

@@ -1,0 +1,15 @@
+C:\Users\acafe\source\repos\RestaurantManagementSystem\Entity\bin\Debug\net10.0\Entity.deps.json
+C:\Users\acafe\source\repos\RestaurantManagementSystem\Entity\bin\Debug\net10.0\Entity.dll
+C:\Users\acafe\source\repos\RestaurantManagementSystem\Entity\bin\Debug\net10.0\Entity.pdb
+C:\Users\acafe\source\repos\RestaurantManagementSystem\Entity\bin\Debug\net10.0\Core.dll
+C:\Users\acafe\source\repos\RestaurantManagementSystem\Entity\bin\Debug\net10.0\Core.pdb
+C:\Users\acafe\source\repos\RestaurantManagementSystem\Entity\obj\Debug\net10.0\Entity.csproj.AssemblyReference.cache
+C:\Users\acafe\source\repos\RestaurantManagementSystem\Entity\obj\Debug\net10.0\Entity.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\acafe\source\repos\RestaurantManagementSystem\Entity\obj\Debug\net10.0\Entity.AssemblyInfoInputs.cache
+C:\Users\acafe\source\repos\RestaurantManagementSystem\Entity\obj\Debug\net10.0\Entity.AssemblyInfo.cs
+C:\Users\acafe\source\repos\RestaurantManagementSystem\Entity\obj\Debug\net10.0\Entity.csproj.CoreCompileInputs.cache
+C:\Users\acafe\source\repos\RestaurantManagementSystem\Entity\obj\Debug\net10.0\Entity.csproj.Up2Date
+C:\Users\acafe\source\repos\RestaurantManagementSystem\Entity\obj\Debug\net10.0\Entity.dll
+C:\Users\acafe\source\repos\RestaurantManagementSystem\Entity\obj\Debug\net10.0\refint\Entity.dll
+C:\Users\acafe\source\repos\RestaurantManagementSystem\Entity\obj\Debug\net10.0\Entity.pdb
+C:\Users\acafe\source\repos\RestaurantManagementSystem\Entity\obj\Debug\net10.0\ref\Entity.dll
